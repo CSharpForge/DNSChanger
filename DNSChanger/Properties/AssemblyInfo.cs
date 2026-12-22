@@ -5,12 +5,12 @@ using System.Runtime.InteropServices;
 // General Information about an assembly is controlled through the following
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
-[assembly: AssemblyTitle("DNSChanger")]
-[assembly: AssemblyDescription("")]
+[assembly: AssemblyTitle("CSharpForge DNS Changer")]
+[assembly: AssemblyDescription("See and change the DNS servers your network adapters use.")]
 [assembly: AssemblyConfiguration("")]
-[assembly: AssemblyCompany("")]
-[assembly: AssemblyProduct("DNSChanger")]
-[assembly: AssemblyCopyright("Copyright ©  2022")]
+[assembly: AssemblyCompany("CSharpForge")]
+[assembly: AssemblyProduct("CSharpForge DNS Changer")]
+[assembly: AssemblyCopyright("Copyright © 2022-2026 CSharpForge")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 
