@@ -26,6 +26,14 @@ Grab the latest build from the [Releases](../../releases) page.
 2. Restore NuGet packages (Newtonsoft.Json)
 3. Build the `DNSChanger` project in `Release` configuration
 
+## Releases
+
+Releases make themselves. Every push to `main` that changes the app (not just documents or
+workflows) is built, gets the next version number (`1.0.0` becomes `1.0.1`) and is published on
+the [Releases](../../releases) page by `.github/workflows/release.yml`. If something fails,
+nothing is released. For a bigger step (`1.1.0` or `2.0.0`), run the Release workflow by hand from
+the Actions tab and pick `minor` or `major`.
+
 ## Usage
 
 1. Launch `DNSChanger.exe`
