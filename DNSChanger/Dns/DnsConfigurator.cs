@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Globalization;
+using System.IO;
 using System.Text;
 
 namespace DNSChanger.Dns
@@ -90,8 +91,12 @@ namespace DNSChanger.Dns
 
         private static CommandResult Run(string fileName, string arguments)
         {
-            var info = new ProcessStartInfo(fileName, arguments)
+            // Always the copy in the Windows folder. By name alone, Windows would look next to DNSChanger.exe
+            // first, and this runs as administrator.
+            var system = Environment.SystemDirectory;
+            var info = new ProcessStartInfo(Path.Combine(system, fileName), arguments)
             {
+                WorkingDirectory = system,
                 UseShellExecute = false,
                 CreateNoWindow = true,
                 RedirectStandardOutput = true,
