@@ -4,17 +4,17 @@ A lightweight Windows desktop app for viewing and changing the DNS servers used 
 
 ## Features
 
-- Lists all active network interfaces on the machine
-- Shows the DNS servers currently applied to the selected interface
-- Apply DNS servers from a built-in list of public/predefined DNS providers (Cloudflare, Google Public DNS, OpenDNS, Quad9, AdGuard, and more — see [`PredefinedDNSList.json`](DNSChanger/PredefinedDNSList.json))
-- Apply custom DNS servers of your own choosing
-- Reset an interface back to automatic (DHCP-assigned) DNS
-- Flush the local DNS resolver cache
+- Lists your network adapters, connected ones first, and shows the DNS servers each one uses right now (IPv4 and IPv6), including which provider that is
+- Switches one adapter to a public DNS service (Cloudflare, Google, Quad9, OpenDNS, AdGuard, with malware and family filtering options), to your own servers, or back to automatic. Only the adapter you picked is changed
+- Sets IPv6 DNS servers too, so IPv6 lookups don't quietly keep using your old servers
+- Checks typed addresses before applying and shows Windows' own error if a change fails
+- Clears the DNS cache after every change, or on its own with **Clear DNS cache**
+- Opens without an administrator prompt; Windows asks for permission only when you apply a change
 
 ## Requirements
 
-- Windows with .NET Framework 4.8
-- Administrator privileges (the app requests elevation on launch, since changing network adapter settings requires it)
+- Windows 10 or 11 with .NET Framework 4.8
+- Administrator permission to apply a change (Windows shows its prompt when you press **Apply**)
 
 ## Download
 
@@ -28,9 +28,10 @@ Grab the latest build from the [Releases](../../releases) page.
 
 ## Usage
 
-1. Launch `DNSChanger.exe` and accept the UAC prompt
-2. Select a network interface from the dropdown
-3. Either:
-   - Pick a provider from the predefined DNS list and click **Apply**, or
-   - Enter custom DNS server addresses and click **Apply**
-4. Use **Reset** to revert the interface to automatic DNS, or **Flush DNS** to clear the local resolver cache
+1. Launch `DNSChanger.exe`
+2. Pick a network adapter. The box under it shows what that adapter uses now
+3. Choose **Automatic**, **A public DNS service** or **Custom servers**
+4. Press **Apply** (or Enter) and approve the Windows prompt
+5. Press **Refresh** (or F5) after plugging in or switching networks
+
+The list of public DNS services lives in [`PredefinedDNSList.json`](DNSChanger/PredefinedDNSList.json) next to the app, so you can add your own. If that file is missing or can't be read, the built-in list is used.

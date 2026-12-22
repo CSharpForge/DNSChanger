@@ -1,170 +1,122 @@
 [
   {
-    "DNSCountry": "AU",
-    "DNSName": "Cloudflare",
-    "DNSAddress": "1.1.1.1",
-    "DNSAddress2": "1.0.0.1"
+    "Name": "Cloudflare",
+    "Description": "Fast, no filtering.",
+    "IPv4": [
+      "1.1.1.1",
+      "1.0.0.1"
+    ],
+    "IPv6": [
+      "2606:4700:4700::1111",
+      "2606:4700:4700::1001"
+    ]
   },
   {
-    "DNSCountry": "US",
-    "DNSName": "Google Public DNS",
-    "DNSAddress": "8.8.8.8",
-    "DNSAddress2": "8.8.4.4"
+    "Name": "Cloudflare (block malware)",
+    "Description": "Blocks known malware sites.",
+    "IPv4": [
+      "1.1.1.2",
+      "1.0.0.2"
+    ],
+    "IPv6": [
+      "2606:4700:4700::1112",
+      "2606:4700:4700::1002"
+    ]
   },
   {
-    "DNSCountry": "US",
-    "DNSName": "OpenDNS",
-    "DNSAddress": "208.67.222.222",
-    "DNSAddress2": "208.67.220.220"
+    "Name": "Cloudflare (block malware and adult content)",
+    "Description": "Family filter.",
+    "IPv4": [
+      "1.1.1.3",
+      "1.0.0.3"
+    ],
+    "IPv6": [
+      "2606:4700:4700::1113",
+      "2606:4700:4700::1003"
+    ]
   },
   {
-    "DNSCountry": "US",
-    "DNSName": "OpenDNS - 2",
-    "DNSAddress": "208.67.222.220",
-    "DNSAddress2": "208.67.220.222"
+    "Name": "Google Public DNS",
+    "Description": "No filtering.",
+    "IPv4": [
+      "8.8.8.8",
+      "8.8.4.4"
+    ],
+    "IPv6": [
+      "2001:4860:4860::8888",
+      "2001:4860:4860::8844"
+    ]
   },
   {
-    "DNSCountry": "US",
-    "DNSName": "Norton ConnectSafe Basic",
-    "DNSAddress": "199.85.126.10",
-    "DNSAddress2": "199.85.127.10"
+    "Name": "Quad9 (block malware)",
+    "Description": "Blocks known malware sites.",
+    "IPv4": [
+      "9.9.9.9",
+      "149.112.112.112"
+    ],
+    "IPv6": [
+      "2620:fe::fe",
+      "2620:fe::9"
+    ]
   },
   {
-    "DNSCountry": "US",
-    "DNSName": "Comodo Secure",
-    "DNSAddress": "8.26.56.26",
-    "DNSAddress2": "8.20.247.20"
+    "Name": "Quad9 (no blocking)",
+    "Description": "No filtering.",
+    "IPv4": [
+      "9.9.9.10",
+      "149.112.112.10"
+    ],
+    "IPv6": [
+      "2620:fe::10",
+      "2620:fe::fe:10"
+    ]
   },
   {
-    "DNSCountry": "US",
-    "DNSName": "Dyn",
-    "DNSAddress": "216.146.35.35",
-    "DNSAddress2": "216.146.36.36"
+    "Name": "OpenDNS Home",
+    "Description": "Blocks phishing sites.",
+    "IPv4": [
+      "208.67.222.222",
+      "208.67.220.220"
+    ],
+    "IPv6": [
+      "2620:119:35::35",
+      "2620:119:53::53"
+    ]
   },
   {
-    "DNSCountry": "US",
-    "DNSName": "Norton DNS",
-    "DNSAddress": "198.153.192.1",
-    "DNSAddress2": "198.153.194.1"
+    "Name": "AdGuard (block ads and trackers)",
+    "Description": "Blocks ads, trackers and phishing.",
+    "IPv4": [
+      "94.140.14.14",
+      "94.140.15.15"
+    ],
+    "IPv6": [
+      "2a10:50c0::ad1:ff",
+      "2a10:50c0::ad2:ff"
+    ]
   },
   {
-    "DNSCountry": "US",
-    "DNSName": "Comodo",
-    "DNSAddress": "156.154.70.22",
-    "DNSAddress2": "156.154.71.22"
+    "Name": "AdGuard Family",
+    "Description": "Blocks ads, trackers and adult content, and turns on safe search.",
+    "IPv4": [
+      "94.140.14.15",
+      "94.140.15.16"
+    ],
+    "IPv6": [
+      "2a10:50c0::bad1:ff",
+      "2a10:50c0::bad2:ff"
+    ]
   },
   {
-    "DNSCountry": "US",
-    "DNSName": "VeriSign Public DNS",
-    "DNSAddress": "64.6.64.6",
-    "DNSAddress2": "64.6.65.6"
-  },
-  {
-    "DNSCountry": "US",
-    "DNSName": "Qwest",
-    "DNSAddress": "205.171.3.65",
-    "DNSAddress2": "205.171.2.65"
-  },
-  {
-    "DNSCountry": "US",
-    "DNSName": "Sprint",
-    "DNSAddress": "204.97.212.10",
-    "DNSAddress2": "204.117.214.10"
-  },
-  {
-    "DNSCountry": "US",
-    "DNSName": "Quad9 Security",
-    "DNSAddress": "9.9.9.9",
-    "DNSAddress2": "149.112.112.112"
-  },
-  {
-    "DNSCountry": "US",
-    "DNSName": "Quad9 No Security",
-    "DNSAddress": "9.9.9.10",
-    "DNSAddress2": "149.112.112.10"
-  },
-  {
-    "DNSCountry": "US",
-    "DNSName": "Sprintlink",
-    "DNSAddress": "199.2.252.10",
-    "DNSAddress2": "204.97.212.10"
-  },
-  {
-    "DNSCountry": "US",
-    "DNSName": "UltraDNS",
-    "DNSAddress": "204.69.234.1",
-    "DNSAddress2": "204.74.101.1"
-  },
-  {
-    "DNSCountry": "US",
-    "DNSName": "Neustar 1",
-    "DNSAddress": "156.154.70.1",
-    "DNSAddress2": "156.154.71.1"
-  },
-  {
-    "DNSCountry": "US",
-    "DNSName": "Neustar 2",
-    "DNSAddress": "156.154.70.5",
-    "DNSAddress2": "156.154.71.5"
-  },
-  {
-    "DNSCountry": "GB",
-    "DNSName": "Zen Internet",
-    "DNSAddress": "212.23.8.1",
-    "DNSAddress2": "212.23.3.1"
-  },
-  {
-    "DNSCountry": "GB",
-    "DNSName": "Orange DNS",
-    "DNSAddress": "195.92.195.94",
-    "DNSAddress2": "195.92.195.95"
-  },
-  {
-    "DNSCountry": "RU",
-    "DNSName": "Safe DNS",
-    "DNSAddress": "195.46.39.39",
-    "DNSAddress2": "195.46.39.40"
-  },
-  {
-    "DNSCountry": "RU",
-    "DNSName": "AdGuard",
-    "DNSAddress": "94.140.14.14",
-    "DNSAddress2": "94.140.15.15"
-  },
-  {
-    "DNSCountry": "RU",
-    "DNSName": "Yandex",
-    "DNSAddress": "77.88.8.1",
-    "DNSAddress2": "77.88.8.8"
-  },
-  {
-    "DNSCountry": "DE",
-    "DNSName": "DNS WATCH",
-    "DNSAddress": "84.200.69.80",
-    "DNSAddress2": "84.200.70.40"
-  },
-  {
-    "DNSCountry": "NL",
-    "DNSName": "Freenom World",
-    "DNSAddress": "80.80.80.80",
-    "DNSAddress2": "80.80.81.81"
-  },
-  {
-    "DNSCountry": "DK",
-    "DNSName": "Censurfridns",
-    "DNSAddress": "89.233.43.71",
-    "DNSAddress2": "91.239.100.100"
-  },
-  {
-    "DNSCountry": "AT",
-    "DNSName": "FreeDNS",
-    "DNSAddress": "37.235.1.174",
-    "DNSAddress2": "37.235.1.177"
-  },
-  {
-    "DNSCountry": "FR",
-    "DNSName": "FDN",
-    "DNSAddress": "80.67.169.12",
-    "DNSAddress2": "80.67.169.40"
+    "Name": "AdGuard (no filtering)",
+    "Description": "No filtering.",
+    "IPv4": [
+      "94.140.14.140",
+      "94.140.14.141"
+    ],
+    "IPv6": [
+      "2a10:50c0::1:ff",
+      "2a10:50c0::2:ff"
+    ]
   }
 ]
